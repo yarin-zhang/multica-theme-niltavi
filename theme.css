@@ -1,0 +1,278 @@
+/* Niltavi — the Niltavi UI palette (https://ui.niltavi.com) for Multica.
+   Variables: https://github.com/multica-ai/multica/blob/main/docs/theming.md */
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 1000;
+  src: url(fonts/dm-sans-latin-wght-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.theme-light {
+  /* Niltavi primitives */
+  --nt-paper: oklch(0.958 0.015 90.2);
+  --nt-ink: oklch(0.343 0.03 175.6);
+  --nt-surface: oklch(0.964 0.013 90.2);
+  --nt-fill: oklch(0.915 0.014 98.6);
+  --nt-fill-strong: oklch(0.896 0.014 102.5);
+  --nt-line: oklch(0.872 0.014 107.8);
+  --nt-line-soft: oklch(0.909 0.014 99.9);
+  --nt-accent: oklch(0.548 0.23 267.9);
+  --nt-flat: 0 0 0 0 transparent;
+
+  /* Surfaces */
+  --app-shell: var(--nt-paper);
+  --sidebar: var(--nt-paper);
+  --page-canvas: var(--nt-surface);
+  --surface: var(--nt-surface);
+  --surface-raised: var(--nt-surface);
+  --surface-hover: var(--nt-fill);
+  --surface-selected: var(--nt-fill-strong);
+  --surface-border: var(--nt-line);
+  --border: var(--nt-line-soft);
+  --input: oklch(0.823 0.014 118.5);
+  --ring: oklch(0.641 0.191 266.9);
+  --muted: var(--nt-fill);
+  --accent: var(--nt-fill);
+  --secondary: oklch(0.933 0.01 97);
+  --sidebar-accent: var(--nt-fill-strong);
+  --sidebar-border: var(--nt-line);
+  --sidebar-ring: oklch(0.641 0.191 266.9);
+
+  /* Text */
+  --foreground: var(--nt-ink);
+  --surface-foreground: var(--nt-ink);
+  --surface-selected-foreground: var(--nt-ink);
+  --card-foreground: var(--nt-ink);
+  --popover-foreground: var(--nt-ink);
+  --accent-foreground: var(--nt-ink);
+  --secondary-foreground: oklch(0.472 0.051 254.9);
+  --sidebar-foreground: var(--nt-ink);
+  --sidebar-accent-foreground: var(--nt-ink);
+  --muted-foreground: oklch(0.466 0.024 168.6);
+  --faint-foreground: oklch(0.548 0.021 83);
+
+  /* Accent and intent */
+  --primary: var(--nt-ink);
+  --primary-foreground: var(--nt-paper);
+  --sidebar-primary: var(--nt-accent);
+  --sidebar-primary-foreground: white;
+  --brand: var(--nt-accent);
+  --brand-foreground: white;
+  --button-primary: var(--nt-accent);
+  --button-primary-foreground: white;
+  --switch-checked-background: var(--nt-accent);
+  --destructive: oklch(0.548 0.22 20.9);
+  --success: oklch(0.548 0.133 156.2);
+  --warning: oklch(0.548 0.117 72.5);
+  --info: oklch(0.549 0.13 242.1);
+
+  /* Status and priority */
+  --status-in-progress: oklch(0.548 0.117 72.5);
+  --status-in-review: oklch(0.548 0.24 295.9);
+  --status-done: oklch(0.548 0.133 156.2);
+  --status-blocked: oklch(0.548 0.22 20.9);
+  --priority-urgent: oklch(0.548 0.22 20.9);
+  --priority-high: oklch(0.64 0.174 48);
+  --priority-medium: oklch(0.64 0.133 79.6);
+  --priority-low: oklch(0.549 0.13 242.1);
+  --pr-open: oklch(0.548 0.133 156.2);
+  --pr-merged: oklch(0.548 0.24 295.9);
+  --pr-closed: oklch(0.548 0.22 20.9);
+
+  /* Labels */
+  --palette-gray: oklch(0.548 0.026 266.7);
+  --palette-red: oklch(0.548 0.22 20.9);
+  --palette-orange: oklch(0.548 0.172 40);
+  --palette-yellow: oklch(0.548 0.117 72.5);
+  --palette-green: oklch(0.471 0.11 158.3);
+  --palette-teal: oklch(0.549 0.13 242.1);
+  --palette-blue: oklch(0.548 0.23 267.9);
+  --palette-indigo: oklch(0.398 0.183 271.9);
+  --palette-purple: oklch(0.548 0.24 295.9);
+  --label-chip-color: white;
+
+  /* Charts */
+  --chart-1: oklch(0.548 0.23 267.9);
+  --chart-2: oklch(0.64 0.174 48);
+  --chart-3: oklch(0.548 0.133 156.2);
+  --chart-4: oklch(0.471 0.22 296.9);
+  --chart-5: oklch(0.471 0.105 66.1);
+
+  /* Shape and depth: hairlines, no drop shadows */
+  --radius: 0.5rem;
+  --input-radius: 0.75rem;
+  --surface-shadow: var(--nt-flat);
+  --page-shadow: var(--nt-flat);
+  --board-card-shadow: var(--nt-flat);
+  --menu-shadow: var(--nt-flat);
+  --floating-shadow: var(--nt-flat);
+  --tooltip-shadow: var(--nt-flat);
+  --floating-border-color: var(--nt-line);
+  --tooltip: var(--nt-ink);
+  --tooltip-foreground: var(--nt-paper);
+  --icon-stroke-width: 1.75;
+  --scrollbar-thumb: color-mix(in oklab, var(--nt-ink) 14%, transparent);
+  --scrollbar-thumb-hover: color-mix(in oklab, var(--nt-ink) 26%, transparent);
+
+  /* Type */
+  --font-ui: "DM Sans";
+  --font-content-latin: "DM Sans";
+
+  /* Content */
+  --link-color: oklch(0.472 0.051 254.9);
+  --link-decoration-color: color-mix(in oklab, oklch(0.472 0.051 254.9) 40%, transparent);
+  --link-decoration-color-hover: oklch(0.472 0.051 254.9);
+  --mention-color: oklch(0.472 0.211 270);
+  --blockquote-style: normal;
+  --highlight-background: color-mix(in oklab, oklch(0.813 0.144 90) 45%, transparent);
+  --find-match: oklch(0.889 0.108 92.8);
+  --find-match-active: oklch(0.812 0.138 64);
+  --find-match-foreground: var(--nt-ink);
+  --code-block-background: var(--nt-line-soft);
+  --code-keyword: oklch(0.548 0.23 267.9);
+  --code-string: oklch(0.471 0.11 158.3);
+  --code-number: oklch(0.548 0.172 40);
+  --code-function: oklch(0.548 0.24 295.9);
+  --code-property: oklch(0.471 0.105 66.1);
+  --code-variable: oklch(0.548 0.22 20.9);
+  --code-type: oklch(0.472 0.119 244.9);
+  --code-deletion: oklch(0.548 0.22 20.9);
+  --code-tag: oklch(0.548 0.23 267.9);
+}
+
+.theme-dark {
+  /* Niltavi primitives */
+  --nt-paper: oklch(0.958 0.015 90.2);
+  --nt-night: oklch(0.186 0.038 266.6);
+  --nt-dusk: oklch(0.255 0.037 268.2);
+  --nt-surface: oklch(0.207 0.038 267.1);
+  --nt-fill: oklch(0.231 0.037 267.6);
+  --nt-line: oklch(0.271 0.036 267.2);
+  --nt-accent: oklch(0.727 0.141 264);
+  --nt-accent-ink: oklch(0.185 0.087 275.6);
+  --nt-flat: 0 0 0 0 transparent;
+
+  /* Surfaces */
+  --app-shell: var(--nt-night);
+  --sidebar: var(--nt-night);
+  --page-canvas: var(--nt-surface);
+  --surface: var(--nt-surface);
+  --surface-raised: oklch(0.221 0.037 267.4);
+  --surface-hover: var(--nt-fill);
+  --surface-selected: var(--nt-dusk);
+  --surface-border: var(--nt-line);
+  --border: var(--nt-fill);
+  --input: oklch(0.314 0.034 267.5);
+  --ring: var(--nt-accent);
+  --muted: var(--nt-fill);
+  --accent: var(--nt-fill);
+  --secondary: oklch(0.228 0.039 264.2);
+  --sidebar-accent: var(--nt-dusk);
+  --sidebar-border: var(--nt-line);
+  --sidebar-ring: var(--nt-accent);
+
+  /* Text */
+  --foreground: var(--nt-paper);
+  --surface-foreground: var(--nt-paper);
+  --surface-selected-foreground: var(--nt-paper);
+  --card-foreground: var(--nt-paper);
+  --popover-foreground: var(--nt-paper);
+  --accent-foreground: var(--nt-paper);
+  --secondary-foreground: oklch(0.811 0.036 254.9);
+  --sidebar-foreground: var(--nt-paper);
+  --sidebar-accent-foreground: var(--nt-paper);
+  --muted-foreground: oklch(0.725 0.02 269);
+  --faint-foreground: oklch(0.64 0.024 268.3);
+
+  /* Accent and intent */
+  --primary: var(--nt-paper);
+  --primary-foreground: var(--nt-night);
+  --sidebar-primary: var(--nt-accent);
+  --sidebar-primary-foreground: var(--nt-accent-ink);
+  --brand: var(--nt-accent);
+  --brand-foreground: var(--nt-accent-ink);
+  --button-primary: var(--nt-accent);
+  --button-primary-foreground: var(--nt-accent-ink);
+  --switch-checked-background: var(--nt-accent);
+  --switch-checked-thumb: var(--nt-accent-ink);
+  --destructive: oklch(0.727 0.17 19.2);
+  --success: oklch(0.725 0.166 152.2);
+  --warning: oklch(0.813 0.144 90);
+  --info: oklch(0.726 0.141 233.1);
+
+  /* Status and priority */
+  --status-in-progress: oklch(0.813 0.144 90);
+  --status-in-review: oklch(0.726 0.159 294.1);
+  --status-done: oklch(0.725 0.166 152.2);
+  --status-blocked: oklch(0.727 0.17 19.2);
+  --priority-urgent: oklch(0.727 0.17 19.2);
+  --priority-high: oklch(0.726 0.176 56.9);
+  --priority-medium: oklch(0.813 0.144 90);
+  --priority-low: oklch(0.726 0.141 233.1);
+  --pr-open: oklch(0.725 0.166 152.2);
+  --pr-merged: oklch(0.726 0.159 294.1);
+  --pr-closed: oklch(0.727 0.17 19.2);
+
+  /* Labels */
+  --palette-gray: oklch(0.725 0.02 269);
+  --palette-red: oklch(0.727 0.17 19.2);
+  --palette-orange: oklch(0.726 0.176 56.9);
+  --palette-yellow: oklch(0.813 0.144 90);
+  --palette-green: oklch(0.725 0.166 152.2);
+  --palette-teal: oklch(0.726 0.141 233.1);
+  --palette-blue: oklch(0.727 0.141 264);
+  --palette-indigo: oklch(0.812 0.094 259.9);
+  --palette-purple: oklch(0.726 0.159 294.1);
+  --label-chip-color: var(--nt-night);
+
+  /* Charts */
+  --chart-1: oklch(0.727 0.141 264);
+  --chart-2: oklch(0.812 0.138 64);
+  --chart-3: oklch(0.889 0.08 150.2);
+  --chart-4: oklch(0.64 0.217 294.9);
+  --chart-5: oklch(0.64 0.133 79.6);
+
+  /* Shape and depth: hairlines, no drop shadows */
+  --radius: 0.5rem;
+  --input-radius: 0.75rem;
+  --surface-shadow: var(--nt-flat);
+  --page-shadow: var(--nt-flat);
+  --board-card-shadow: var(--nt-flat);
+  --menu-shadow: var(--nt-flat);
+  --floating-shadow: var(--nt-flat);
+  --tooltip-shadow: var(--nt-flat);
+  --floating-border-color: var(--nt-line);
+  --tooltip: oklch(0.331 0.035 268.8);
+  --tooltip-foreground: var(--nt-paper);
+  --icon-stroke-width: 1.75;
+  --scrollbar-thumb: color-mix(in oklab, var(--nt-paper) 12%, transparent);
+  --scrollbar-thumb-hover: color-mix(in oklab, var(--nt-paper) 24%, transparent);
+
+  /* Type */
+  --font-ui: "DM Sans";
+  --font-content-latin: "DM Sans";
+
+  /* Content */
+  --link-color: oklch(0.811 0.036 254.9);
+  --link-decoration-color: color-mix(in oklab, oklch(0.811 0.036 254.9) 40%, transparent);
+  --link-decoration-color-hover: oklch(0.811 0.036 254.9);
+  --mention-color: oklch(0.812 0.094 259.9);
+  --blockquote-style: normal;
+  --highlight-background: color-mix(in oklab, oklch(0.813 0.144 90) 35%, transparent);
+  --find-match: oklch(0.813 0.144 90);
+  --find-match-active: oklch(0.726 0.176 56.9);
+  --find-match-foreground: var(--nt-night);
+  --code-block-background: var(--nt-fill);
+  --code-keyword: oklch(0.727 0.141 264);
+  --code-string: oklch(0.725 0.166 152.2);
+  --code-number: oklch(0.726 0.176 56.9);
+  --code-function: oklch(0.726 0.159 294.1);
+  --code-property: oklch(0.813 0.144 90);
+  --code-variable: oklch(0.727 0.17 19.2);
+  --code-type: oklch(0.726 0.141 233.1);
+  --code-deletion: oklch(0.727 0.17 19.2);
+  --code-tag: oklch(0.727 0.141 264);
+}
