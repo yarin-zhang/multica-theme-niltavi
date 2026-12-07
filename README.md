@@ -1,21 +1,33 @@
-# Niltavi
+<div align="center">
 
-The [Niltavi UI](https://ui.niltavi.com) look for [Multica](https://multica.ai): warm paper and forest ink in light mode, deep night blue in dark mode, a niltava-blue accent, hairlines instead of drop shadows, and DM Sans.
+<img src="docs/assets/niltavi-bird.svg" width="112" alt="A blue and yellow niltava resting on a branch" />
 
-Install it from **Settings → Appearance → Manage** in Multica, or download `theme.zip` from the latest release and import it.
+# Niltavi for Multica
 
-## Develop
+*Warm paper, forest ink, niltava blue.*
 
-Symlink this folder into Multica Desktop's themes folder (**Settings → Appearance → Open themes folder**); saving `theme.css` updates every open window.
+[Niltavi UI](https://ui.niltavi.com/) · [简体中文](docs/zh-CN/README.md)
 
-Check it from a checkout of `multica-ai/multica`:
+</div>
 
-```sh
-pnpm theme:check <this folder>
-```
+---
 
-To release, bump `version` in `manifest.json`, tag the commit with the same version and push the tag. The workflow attaches `theme.zip`.
+A theme that brings the [Niltavi UI](https://github.com/niltavi/niltavi-ui) palette to [Multica](https://multica.ai). In light mode the page sits on warm paper with forest-green ink. In dark mode it moves to a deep night blue. Niltava blue marks what you can act on: primary buttons, links, switches, and the focus ring.
 
-## License
+Hairlines take the place of drop shadows, so lists, boards, and menus stay flat and quiet. Statuses, priorities, labels, charts, and code highlighting draw from the same palette. The interface is set in DM Sans, which ships with the theme.
 
-MIT. DM Sans is licensed under the SIL Open Font License, see `fonts/DM-Sans-OFL.txt`.
+To install it, download `theme.zip` from the [latest release](https://github.com/yarin-zhang/multica-theme-niltavi/releases/latest), open **Settings → Appearance** in Multica, and choose **Import theme**.
+
+The theme is MIT licensed. DM Sans is licensed under the [SIL Open Font License](fonts/DM-Sans-OFL.txt).
+
+<br />
+
+<div>
+<a href="docs/en/for-agents.md">For agents</a>
+<a href="https://niltavi.com/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/niltavi-logo-dark.svg" />
+  <img align="right" src="docs/assets/niltavi-logo-light.svg" width="72" height="26" alt="niltavi" />
+</picture>
+</a>
+</div>
