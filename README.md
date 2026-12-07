@@ -22,6 +22,12 @@ The theme is MIT licensed. DM Sans is licensed under the [SIL Open Font License]
 
 <br />
 
+![Niltavi in light mode: an issue list beside an open issue, on warm paper with forest-green text](docs/assets/screenshots/light.png)
+
+![Niltavi in dark mode: the same issue list and open issue on deep night blue](docs/assets/screenshots/dark.png)
+
+<br />
+
 <div>
 <a href="docs/en/for-agents.md">For agents</a>
 <a href="https://niltavi.com/">

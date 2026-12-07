@@ -22,6 +22,12 @@
 
 <br />
 
+![Niltavi 浅色模式：任务列表和打开的任务详情，暖纸底配墨绿字](../assets/screenshots/light.png)
+
+![Niltavi 深色模式：同一个任务列表和任务详情，深夜蓝底](../assets/screenshots/dark.png)
+
+<br />
+
 <div>
 <a href="../en/for-agents.md">For agents</a>
 <a href="https://niltavi.com/">
